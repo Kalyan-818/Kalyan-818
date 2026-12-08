@@ -39,14 +39,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kalyan-818/Ransomware-Detection-Using-Machine-Learning-Algorithms"><img src="ransomware.svg" alt="Ransomware Detection Using Machine Learning" width="100%"></a>
+<p align="center"><a href="https://github.com/Kalyan-818/Ransomware-Detection-Using-Machine-Learning-Algorithms"><img src="https://raw.githubusercontent.com/jdecked/twemoji/v15.1.0/assets/72x72/1f6e1.png" alt="Ransomware Detection Using Machine Learning" width="72"></a></p>
 <h3>Ransomware Detection Using Machine Learning</h3>
 <p>Detects ransomware from system behaviour and file activity, comparing three models.</p>
 <p><b>Tech stack:</b> Python, Random Forest, Logistic Regression, Decision Tree</p>
 <p><a href="https://github.com/Kalyan-818/Ransomware-Detection-Using-Machine-Learning-Algorithms">View code on GitHub</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Kalyan-818/user_registration"><img src="user-management.svg" alt="Java Backend User Management System" width="100%"></a>
+<p align="center"><a href="https://github.com/Kalyan-818/user_registration"><img src="https://raw.githubusercontent.com/jdecked/twemoji/v15.1.0/assets/72x72/1f465.png" alt="Java Backend User Management System" width="72"></a></p>
 <h3>Java Backend User Management System</h3>
 <p>REST APIs with CRUD operations, validation and exception handling.</p>
 <p><b>Tech stack:</b> Java, Spring Boot, JPA/Hibernate, MySQL</p>
@@ -55,11 +55,11 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://farmsync-farm.netlify.app/"><img src="farmsync.svg" alt="FarmSync" width="100%"></a>
+<p align="center"><a href="https://github.com/Kalyan-818/FARMSYNC"><img src="https://raw.githubusercontent.com/jdecked/twemoji/v15.1.0/assets/72x72/1f33e.png" alt="FarmSync" width="72"></a></p>
 <h3>FarmSync</h3>
 <p>Group project: a farming website with crop guides, a crop calendar and smart-farming topics.</p>
 <p><b>Tech stack:</b> HTML, CSS</p>
-<p><a href="https://farmsync-farm.netlify.app/">Live demo</a> · <a href="https://github.com/Kalyan-818/FARMSYNC">View code on GitHub</a></p>
+<p><a href="https://github.com/Kalyan-818/FARMSYNC">View code on GitHub</a></p>
 </td>
 </tr>
 </table>
