@@ -39,18 +39,27 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/Kalyan-818/Ransomware-Detection-Using-Machine-Learning-Algorithms"><img src="https://opengraph.githubassets.com/1/Kalyan-818/Ransomware-Detection-Using-Machine-Learning-Algorithms" alt="Ransomware Detection Using Machine Learning" width="100%"></a>
+<a href="https://github.com/Kalyan-818/Ransomware-Detection-Using-Machine-Learning-Algorithms"><img src="ransomware.svg" alt="Ransomware Detection Using Machine Learning" width="100%"></a>
 <h3>Ransomware Detection Using Machine Learning</h3>
 <p>Detects ransomware from system behaviour and file activity, comparing three models.</p>
 <p><b>Tech stack:</b> Python, Random Forest, Logistic Regression, Decision Tree</p>
 <p><a href="https://github.com/Kalyan-818/Ransomware-Detection-Using-Machine-Learning-Algorithms">View code on GitHub</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Kalyan-818/user_registration"><img src="https://opengraph.githubassets.com/1/Kalyan-818/user_registration" alt="Java Backend User Management System" width="100%"></a>
+<a href="https://github.com/Kalyan-818/user_registration"><img src="user-management.svg" alt="Java Backend User Management System" width="100%"></a>
 <h3>Java Backend User Management System</h3>
 <p>REST APIs with CRUD operations, validation and exception handling.</p>
 <p><b>Tech stack:</b> Java, Spring Boot, JPA/Hibernate, MySQL</p>
 <p><a href="https://github.com/Kalyan-818/user_registration">View code on GitHub</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://farmsync-farm.netlify.app/"><img src="farmsync.svg" alt="FarmSync" width="100%"></a>
+<h3>FarmSync</h3>
+<p>Group project: a farming website with crop guides, a crop calendar and smart-farming topics.</p>
+<p><b>Tech stack:</b> HTML, CSS</p>
+<p><a href="https://farmsync-farm.netlify.app/">Live demo</a> · <a href="https://github.com/Kalyan-818/FARMSYNC">View code on GitHub</a></p>
 </td>
 </tr>
 </table>
