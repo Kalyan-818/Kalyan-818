@@ -4,7 +4,7 @@
 
 ### Python Full Stack Developer from Hyderabad, India
 
-[Portfolio](https://kalyanreddygujjulaportfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gujjula-kalyan-reddy/) · [Email](mailto:kalyanreddy502@gmail.com) · [LeetCode](https://leetcode.com/u/Kalyanreddy502/)
+[Portfolio](https://gujjula-kalyan-reddy.netlify.app) · [LinkedIn](https://www.linkedin.com/in/gujjula-kalyan-reddy/) · [Email](mailto:kalyanreddy502@gmail.com) · [LeetCode](https://leetcode.com/u/Kalyanreddy502/)
 
 ## About
 
@@ -72,4 +72,4 @@
 
 ## Let's connect
 
-[Portfolio](https://kalyanreddygujjulaportfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gujjula-kalyan-reddy/) · [Email](mailto:kalyanreddy502@gmail.com) · [LeetCode](https://leetcode.com/u/Kalyanreddy502/)
+[Portfolio](https://gujjula-kalyan-reddy.netlify.app) · [LinkedIn](https://www.linkedin.com/in/gujjula-kalyan-reddy/) · [Email](mailto:kalyanreddy502@gmail.com) · [LeetCode](https://leetcode.com/u/Kalyanreddy502/)
